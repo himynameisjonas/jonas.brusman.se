@@ -31,7 +31,7 @@
     "@shopify/prettier-plugin-liquid": "^1.4.4",
     "@tailwindcss/postcss": "^4.0.8",
     "dotenv": "^16.5.0",
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.6.4",
     "prettier": "^3.5.2",
     "prettier-plugin-tailwindcss": "^0.6.11",
     "striptags": "3.2.0",
